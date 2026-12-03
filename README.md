@@ -1,4 +1,4 @@
-# 🍽️ Hotel Golden Lotus
+🍽️ Hotel Golden Lotus
 ### Restaurant Website & Digital Ordering Solution
 
 A modern restaurant web application developed by **Axiom Infotech** to enhance customer experience and streamline restaurant operations through digital technology.
@@ -71,3 +71,20 @@ Custom Software Development | Business Websites | Digital Solutions
 ---
 
 *Portfolio Demonstration Project | Hotel Golden Lotus*
+## 📸 Project Screenshots
+
+### 🏠 Homepage
+![Hotel Golden Lotus Homepage](./Screen_shots/1_Homepage.png)
+
+### 🍽️ Menu
+![Restaurant Menu](./Screen_shots/Menu.png)
+
+### 🛒 Website Preview
+![Website Preview](./Screen_shots/2_Homepage.png)
+
+### 🍽️ Visit us
+![Restaurant Menu](./Screen_shots/Visitus.png)
+
+
+
+
